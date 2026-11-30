@@ -18,7 +18,7 @@
 
 <img align="right" alt="TCS" width="120" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Tata_Consultancy_Services_Logo.svg" />
 
-- 🎯 Software Engineer with 2+ years of professional experience
+- 🎯 Software Engineer with 3+ years of professional experience
 - 🏢 Currently at **Tata Consultancy Services (TCS)**
 - 🏦 Building enterprise financial & wealth management platforms in fintech
 - ⚙️ Expert in scalable microservices, cloud-native architectures, and distributed systems
